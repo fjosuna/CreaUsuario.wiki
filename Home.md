@@ -12,11 +12,11 @@ Se han creado tres capas bien desacopladas:
 
 
 ## Entity Framework
-Se ha usado el gestor LocalDB (versión ligera del SqlExpress) para crear la base de datos Usuario.mdf, la cual se debe copiar en la carpeta C:\bd del ordenador donde se ejecute la aplicacion. Aunque el fichero de base de datos se ha incluido en el proyecto, si se usara dicho fichero en la aplicación con el visual studio, éste lo bloquería y no dejaría acceder o insertar datos.
+Se ha usado el gestor LocalDB (versión ligera del SqlExpress) para crear la base de datos Usuario.mdf, la cual se debe copiar en la carpeta "C:\bd" del ordenador donde se ejecute la aplicación. Aunque el fichero de base de datos se ha incluido en el proyecto, si se usara dicho fichero en la aplicación con el visual studio, éste lo bloquería y no dejaría acceder o insertar datos.
 
 ## Pruebas
-Se ha creado un proyecto de pruebas unitarias con dos pruebas:
-* Método TestCreaUsuarioSensibleMinusculas. Suponiendo el requisito de que el nombre del usuario debe ser sensible a minusculas/mayusculas, se comprueba que no existe el usuario x despues de crear el usuario X.
+Se ha creado un proyecto de pruebas unitarias con tres pruebas:
+* Método TestCreaUsuarioSensibleMinusculas. Suponiendo el requisito de que el nombre del usuario debe ser sensible a minusculas/mayusculas, se comprueba que no existe el usuario x después de crear el usuario X.
 
 * Método TestCreaUsuario. Crea el usuario y seguidamente comprueba que se haya creado realmente.
 
