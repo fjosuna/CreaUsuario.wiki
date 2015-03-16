@@ -1,11 +1,14 @@
 # Creando usuario
 La solución se ha creado con la version Express del Visual Studio 2013 para la Web
 
-## Capas
-Se han creado tres capas, la de datos (proyecto Usuario.CapaDatos), la de negocio (proyecto Usuario.CapaLogicaNegocio) y la de web que para no complicarlo mucho se concentraría en la pagina de inicio Default.aspx
-
 ## Inyeccion de dependencias
 Se ha usado el framework Unity (desarrollado por Microsoft) como contendor IoC
+
+## Capas
+Se han creado tres capas bien desacopladas:
+* La de datos, implementada en el proyecto Usuario.CapaDatos
+* La de negocio, implementada en el proyecto Usuario.CapaLogicaNegocio
+* La de web que, para no complicarlo mas, se concentraría en la página de inicio Default.aspx
 
 ## Pruebas
 Se ha creado un proyecto de pruebas unitarias con dos pruebas:
